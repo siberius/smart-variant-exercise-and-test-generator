@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 (2026-11-26)
+
+- Added an explicit post-grading offer in Phase 5 (`en/` and `cs/`) to generate a detailed exercise-by-exercise evaluation by task and by student pseudocode.
+- Updated `README.md` and `README.cs.md` feature lists.
+
 ## 1.0.0 (2026-11-26)
 
 - Initial public release of `smart-variant-exercise-and-test-generator`.

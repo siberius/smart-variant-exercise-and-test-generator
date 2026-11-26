@@ -17,6 +17,7 @@ A didactic prompt for teachers and assessment authors that generates parallel te
 - Complete teacher answer key with grading scale, synonym/typo rules and Bloom's taxonomy table.
 - Separate-page anonymization sheet generating unique legibility-filtered pseudocodes (omitting `0/O` and `1/I/l`) so scanned tests contain no student names when uploaded for AI grading (Phase 5).
 - Supports chat output or downloadable `.docx` specifications with UTF-8 diacritics protection.
+- After grading scans, explicitly offers a detailed exercise-by-exercise evaluation both for the whole class (by task and Bloom level) and individually per student pseudocode (in chat or `.docx`).
 
 ## What it is not
 

@@ -17,6 +17,7 @@ Didaktický prompt pro učitele a tvůrce testů, který ze zadaného učiva vyt
 - Kompletní učitelský klíč se stupnicí hodnocení, pravidly pro synonyma či překlepy a tabulkou Bloomovy taxonomie.
 - Samostatný anonymizační arch na oddělené stránce s unikátními pseudokódy bez zaměnitelných znaků (`0/O`, `1/I/l`), aby naskenované testy neobsahovaly jména žáků při AI vyhodnocení (Fáze 5).
 - Podpora výstupu přímo v chatu i generování `.docx` souborů s ochranou UTF-8 diakritiky.
+- Po vyhodnocení skenů výslovně nabízí podrobné hodnocení každého jednotlivého cvičení, a to souhrnně pro třídu (podle úloh a Bloomovy taxonomie) i individuálně ke každému žákovskému pseudokódu (v chatu nebo jako `.docx`).
 
 ## Co projekt není
 
