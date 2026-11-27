@@ -87,10 +87,10 @@ Tento list si nechává výhradně učitel pro spárování výsledků z AI s ko
 - **Stručná instrukce:** „Každému žákovi přidělte jeden pseudokód. Žák na test píše pouze tento kód. Po odevzdání můžete testy naskenovat a bezpečně nahrát do AI bez porušení GDPR.“
 - **Anonymizační tabulka** (počet řádků dle zadaného počtu žáků, výchozí 30):
   - Generuj náhodné, unikátní a snadno čitelné pseudokódy (např. `K4M-72`, `R9T-15`; vynech zaměnitelné znaky `0/O` a `1/I/l`).
-  - Sloupce tabulky:
-    | Pseudokód žáka | Varianta | Jméno a příjmení žáka (rámeček pro ruční zápis) | Výsledek / Známka |
-    | :--- | :---: | :--- | :---: |
-    | `[unikátní kód]` | `[   ]` | `[dostatečně široký prázdný rámeček]` | `[   ]` |
+  - Sloupce tabulky (každý pseudokód uveď v řádku **dvakrát**: jednou v evidenci pro učitele a podruhé v krajním sloupci k odstřižení a nalepení na test):
+    | Pseudokód žáka | Varianta | Jméno a příjmení žáka (rámeček pro ruční zápis) | Výsledek / Známka | Kód k odstřižení (na test) |
+    | :--- | :---: | :--- | :---: | :---: |
+    | `[unikátní kód]` | `[   ]` | `[dostatečně široký prázdný rámeček]` | `[   ]` | `[stejný unikátní kód]` |
 
 ---
 

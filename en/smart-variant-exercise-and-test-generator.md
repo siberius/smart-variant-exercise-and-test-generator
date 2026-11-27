@@ -87,10 +87,10 @@ The teacher keeps this sheet privately to match AI-graded results back to indivi
 - **Brief instruction:** "Assign one pseudocode to each student. Students write only this code on the test paper. After collection, you may scan the tests and upload them safely to AI without exposing personal data."
 - **Anonymization table** (matching the requested student count, default 30):
   - Generate random, unique, easily legible pseudocodes (e.g., `K4M-72`, `R9T-15`; omit look-alike characters `0/O` and `1/I/l`).
-  - Table columns:
-    | Student Pseudocode | Variant | Student Full Name (box for handwriting) | Score / Grade |
-    | :--- | :---: | :--- | :---: |
-    | `[unique code]` | `[   ]` | `[sufficiently wide blank box]` | `[   ]` |
+  - Table columns (list each pseudocode **twice** per row: once in the teacher's master record and once in the outer cut-out column for gluing onto the test):
+    | Student Pseudocode | Variant | Student Full Name (box for handwriting) | Score / Grade | Cut-out Code (for test) |
+    | :--- | :---: | :--- | :---: | :---: |
+    | `[unique code]` | `[   ]` | `[sufficiently wide blank box]` | `[   ]` | `[same unique code]` |
 
 ---
 
