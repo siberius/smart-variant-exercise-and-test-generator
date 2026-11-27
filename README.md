@@ -1,5 +1,9 @@
 # Smart Prompt: Parallel Variant Exercise and Test Generator
 
+> Article and context on Vibemaker: [Parallel Variant Exercise and Test Generator](https://vibemaker.cz/clanek/generator-variant-testu-a-b-c/)
+
+[![Parallel Variant Exercise and Test Generator](docs/nahled.gif)](https://vibemaker.cz/clanek/generator-variant-testu-a-b-c/)
+
 [Česky](README.cs.md)
 
 A didactic prompt for teachers and assessment authors that generates parallel test variants with identical point distribution and cognitive demand, a full teacher answer key and a GDPR-safe pseudocode anonymization sheet.

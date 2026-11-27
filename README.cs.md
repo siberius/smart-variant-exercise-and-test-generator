@@ -1,5 +1,9 @@
 # Smart Prompt: Generátor paralelních variant cvičení a testů (A, B, C...)
 
+> Online článek a kontext na Vibemaker: [Generátor variantních cvičení a testů](https://vibemaker.cz/clanek/generator-variant-testu-a-b-c/)
+
+[![Generátor variantních cvičení a testů](docs/nahled.gif)](https://vibemaker.cz/clanek/generator-variant-testu-a-b-c/)
+
 [English](README.md)
 
 Didaktický prompt pro učitele a tvůrce testů, který ze zadaného učiva vytvoří paralelní varianty zadání se stejnou bodovou dotací a kognitivní náročností, kompletní učitelský klíč a anonymizační arch s pseudokódy pro bezpečné vyhodnocení.
