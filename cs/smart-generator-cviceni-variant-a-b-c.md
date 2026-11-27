@@ -36,16 +36,16 @@ Všechny vygenerované varianty (A, B, C...) musí mít **zcela shodnou struktur
 ### Výchozí čtyřdílná struktura (celkem 36 bodů)
 *(Pokud učitel zadá jiný počet bodů, poměrově uprav bodování jednotlivých částí.)*
 
-1. **Část 1 – Doplňování pojmů do kontextu (15 bodů) | Bloom L1–L2**
+1. **Část 1: Doplňování pojmů do kontextu (15 bodů) | Bloom L1–L2**
    - 3–5 ucelených vět rovnoměrně pokrývajících učivo.
    - Každá věta má 2–4 mezery označené linkou `____________` (1 mezera = 1 bod).
-2. **Část 2 – Otázky s vysvětlením vlastními slovy (9 bodů) | Bloom L2–L3**
+2. **Část 2: Otázky s vysvětlením vlastními slovy (9 bodů) | Bloom L2–L3**
    - 3 otázky (za 4 body, 3 body a 2 body).
    - Vyžadují vlastní formulaci a pochopení souvislostí, nikoli mechanický opis definice.
-3. **Část 3 – Praktické a problémové úlohy (6 bodů) | Bloom L3–L4**
+3. **Část 3: Praktické a problémové úlohy (6 bodů) | Bloom L3–L4**
    - 3 modelové situace (každá za 2 body).
    - Žák navrhuje řešení, porovnává možnosti nebo zdůvodňuje postup v nové situaci.
-4. **Část 4 – Přiřazování pojmů a definic (6 bodů) | Bloom L1–L3**
+4. **Část 4: Přiřazování pojmů a definic (6 bodů) | Bloom L1–L3**
    - 6 pojmů a 6 očíslovaných popisů/definic. Žák přiřazuje správné číslo k pojmu.
 
 ---
@@ -69,11 +69,11 @@ Všechny vygenerované varianty (A, B, C...) musí mít **zcela shodnou struktur
 - **Klasifikační stupnice** (výchozí pro 36 bodů):
   | Body | Známka | Bloomova úroveň |
   | :--- | :--- | :--- |
-  | 33–36 | 1 – výborný | L4–L6 |
-  | 27–32 | 2 – chvalitebný | L3–L4 |
-  | 19–26 | 3 – dobrý | L2–L3 |
-  | 11–18 | 4 – dostatečný | L1–L2 |
-  | 0–10 | 5 – nedostatečný | L0–L1 |
+  | 33–36 | 1 (výborný) | L4–L6 |
+  | 27–32 | 2 (chvalitebný) | L3–L4 |
+  | 19–26 | 3 (dobrý) | L2–L3 |
+  | 11–18 | 4 (dostatečný) | L1–L2 |
+  | 0–10 | 5 (nedostatečný) | L0–L1 |
 - **Tabulky řešení podle částí:**
   - *Část 1:* Věta | Správné pojmy | Body. (Pravidlo: uznávat věrohodná synonyma; překlep bez vlivu na význam = 0,5 bodu.)
   - *Část 2:* Otázka | Vzorová odpověď | Bodovací pokyn (přesně definovat, co je za 1 b., 2 b. a plný počet).
@@ -86,7 +86,7 @@ Tento list si nechává výhradně učitel pro spárování výsledků z AI s ko
 - **Záhlaví archu:** `Třída: ________________________ | Předmět / Téma: ________________________ | Datum: ____________`
 - **Stručná instrukce:** „Každému žákovi přidělte jeden pseudokód. Žák na test píše pouze tento kód. Po odevzdání můžete testy naskenovat a bezpečně nahrát do AI bez porušení GDPR.“
 - **Anonymizační tabulka** (počet řádků dle zadaného počtu žáků, výchozí 30):
-  - Generuj náhodné, unikátní a snadno čitelné pseudokódy (např. `K4M-72`, `R9T-15` – vynech zaměnitelné znaky `0/O` a `1/I/l`).
+  - Generuj náhodné, unikátní a snadno čitelné pseudokódy (např. `K4M-72`, `R9T-15`; vynech zaměnitelné znaky `0/O` a `1/I/l`).
   - Sloupce tabulky:
     | Pseudokód žáka | Varianta | Jméno a příjmení žáka (rámeček pro ruční zápis) | Výsledek / Známka |
     | :--- | :---: | :--- | :---: |
