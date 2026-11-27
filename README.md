@@ -2,7 +2,11 @@
 
 > Article and context on Vibemaker: [Parallel Variant Exercise and Test Generator](https://vibemaker.cz/clanek/generator-variant-testu-a-b-c/)
 
-[![Parallel Variant Exercise and Test Generator](docs/nahled.gif)](https://vibemaker.cz/clanek/generator-variant-testu-a-b-c/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/generator-variant-testu-a-b-c/">
+    <img src="docs/nahled.gif" alt="Parallel Variant Exercise and Test Generator">
+  </a>
+</p>
 
 [Česky](README.cs.md)
 

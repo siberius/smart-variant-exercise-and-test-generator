@@ -2,7 +2,11 @@
 
 > Online článek a kontext na Vibemaker: [Generátor variantních cvičení a testů](https://vibemaker.cz/clanek/generator-variant-testu-a-b-c/)
 
-[![Generátor variantních cvičení a testů](docs/nahled.gif)](https://vibemaker.cz/clanek/generator-variant-testu-a-b-c/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/generator-variant-testu-a-b-c/">
+    <img src="docs/nahled.gif" alt="Generátor variantních cvičení a testů">
+  </a>
+</p>
 
 [English](README.md)
 
